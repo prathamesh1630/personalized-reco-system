@@ -1,0 +1,501 @@
+age,blood_pressure,glucose_level,heart_rate,symptoms,diagnosis
+69,159,186,87,high glucose fatigue frequent urination,diabetes
+32,120,165,81,high glucose fatigue frequent urination,diabetes
+89,108,151,60,well being no notable symptoms,healthy
+78,150,90,94,high blood pressure headache dizziness,hypertension
+38,143,181,82,high blood pressure headache dizziness,hypertension
+41,128,196,90,high glucose fatigue frequent urination,diabetes
+20,163,110,57,well being no notable symptoms,healthy
+39,179,88,60,well being no notable symptoms,healthy
+70,108,99,100,high glucose fatigue frequent urination,diabetes
+19,128,100,90,high glucose fatigue frequent urination,diabetes
+47,156,70,66,high blood pressure headache dizziness,hypertension
+55,134,60,95,high blood pressure headache dizziness,hypertension
+19,102,105,81,well being no notable symptoms,healthy
+81,147,160,103,high glucose fatigue frequent urination,diabetes
+77,109,149,69,high blood pressure headache dizziness,hypertension
+38,161,169,82,well being no notable symptoms,healthy
+50,150,116,89,well being no notable symptoms,healthy
+75,128,60,81,well being no notable symptoms,healthy
+39,90,122,51,high blood pressure headache dizziness,hypertension
+66,92,114,82,high blood pressure headache dizziness,hypertension
+76,166,174,79,high blood pressure headache dizziness,hypertension
+59,151,112,82,high blood pressure headache dizziness,hypertension
+77,152,196,75,well being no notable symptoms,healthy
+32,114,116,71,well being no notable symptoms,healthy
+79,145,176,115,well being no notable symptoms,healthy
+79,122,94,87,well being no notable symptoms,healthy
+64,127,122,95,high glucose fatigue frequent urination,diabetes
+79,95,84,64,well being no notable symptoms,healthy
+68,147,149,93,high glucose fatigue frequent urination,diabetes
+72,133,134,98,well being no notable symptoms,healthy
+81,134,97,110,high glucose fatigue frequent urination,diabetes
+20,121,189,116,high blood pressure headache dizziness,hypertension
+68,134,194,55,high glucose fatigue frequent urination,diabetes
+24,150,150,58,chest pain shortness of breath palpitations,cardiac_issue
+38,136,76,55,high blood pressure headache dizziness,hypertension
+56,110,187,81,high blood pressure headache dizziness,hypertension
+35,169,167,90,high glucose fatigue frequent urination,diabetes
+21,174,84,57,well being no notable symptoms,healthy
+77,164,147,99,well being no notable symptoms,healthy
+31,125,88,111,well being no notable symptoms,healthy
+26,108,122,111,high blood pressure headache dizziness,hypertension
+70,109,173,56,well being no notable symptoms,healthy
+19,146,108,53,high glucose fatigue frequent urination,diabetes
+77,107,140,55,well being no notable symptoms,healthy
+88,136,143,107,well being no notable symptoms,healthy
+61,138,164,71,high blood pressure headache dizziness,hypertension
+25,103,177,75,high blood pressure headache dizziness,hypertension
+64,104,145,52,high blood pressure headache dizziness,hypertension
+52,120,122,90,high glucose fatigue frequent urination,diabetes
+53,90,163,109,high glucose fatigue frequent urination,diabetes
+67,143,108,63,well being no notable symptoms,healthy
+21,92,130,61,high glucose fatigue frequent urination,diabetes
+19,105,60,61,high glucose fatigue frequent urination,diabetes
+23,176,182,62,high blood pressure headache dizziness,hypertension
+71,146,121,74,high blood pressure headache dizziness,hypertension
+21,164,91,94,chest pain shortness of breath palpitations,cardiac_issue
+71,101,88,68,high blood pressure headache dizziness,hypertension
+80,163,108,104,well being no notable symptoms,healthy
+35,105,89,94,well being no notable symptoms,healthy
+61,161,78,57,well being no notable symptoms,healthy
+51,165,77,102,chest pain shortness of breath palpitations,cardiac_issue
+79,113,60,104,high glucose fatigue frequent urination,diabetes
+31,117,137,81,chest pain shortness of breath palpitations,cardiac_issue
+65,97,174,100,high blood pressure headache dizziness,hypertension
+32,125,172,93,high blood pressure headache dizziness,hypertension
+89,179,173,119,well being no notable symptoms,healthy
+79,97,122,67,chest pain shortness of breath palpitations,cardiac_issue
+57,147,191,71,well being no notable symptoms,healthy
+70,149,188,86,high blood pressure headache dizziness,hypertension
+41,139,67,105,high glucose fatigue frequent urination,diabetes
+43,117,114,108,chest pain shortness of breath palpitations,cardiac_issue
+77,130,162,52,high glucose fatigue frequent urination,diabetes
+58,153,190,77,well being no notable symptoms,healthy
+46,116,91,84,well being no notable symptoms,healthy
+32,152,69,110,high glucose fatigue frequent urination,diabetes
+62,106,169,103,high glucose fatigue frequent urination,diabetes
+82,162,183,112,high glucose fatigue frequent urination,diabetes
+88,122,146,56,high blood pressure headache dizziness,hypertension
+26,173,114,98,chest pain shortness of breath palpitations,cardiac_issue
+18,166,91,80,high glucose fatigue frequent urination,diabetes
+25,118,194,107,chest pain shortness of breath palpitations,cardiac_issue
+80,102,152,110,high blood pressure headache dizziness,hypertension
+28,135,67,73,chest pain shortness of breath palpitations,cardiac_issue
+25,124,124,69,high glucose fatigue frequent urination,diabetes
+52,95,116,86,high blood pressure headache dizziness,hypertension
+52,171,126,53,high blood pressure headache dizziness,hypertension
+50,158,131,69,well being no notable symptoms,healthy
+22,136,113,109,well being no notable symptoms,healthy
+58,114,126,73,well being no notable symptoms,healthy
+45,155,110,99,high blood pressure headache dizziness,hypertension
+24,99,156,98,high blood pressure headache dizziness,hypertension
+89,145,151,100,well being no notable symptoms,healthy
+29,119,67,85,high glucose fatigue frequent urination,diabetes
+51,94,94,115,high glucose fatigue frequent urination,diabetes
+50,122,155,83,chest pain shortness of breath palpitations,cardiac_issue
+65,154,147,85,chest pain shortness of breath palpitations,cardiac_issue
+40,107,137,55,chest pain shortness of breath palpitations,cardiac_issue
+79,138,91,88,well being no notable symptoms,healthy
+54,100,179,91,high glucose fatigue frequent urination,diabetes
+61,174,105,107,high glucose fatigue frequent urination,diabetes
+52,115,114,61,well being no notable symptoms,healthy
+82,152,66,52,well being no notable symptoms,healthy
+64,178,133,67,high blood pressure headache dizziness,hypertension
+20,175,66,89,high glucose fatigue frequent urination,diabetes
+18,148,144,70,high blood pressure headache dizziness,hypertension
+22,116,171,64,well being no notable symptoms,healthy
+31,138,184,75,chest pain shortness of breath palpitations,cardiac_issue
+44,166,95,57,well being no notable symptoms,healthy
+26,122,88,91,high blood pressure headache dizziness,hypertension
+32,90,141,93,chest pain shortness of breath palpitations,cardiac_issue
+59,110,61,63,well being no notable symptoms,healthy
+68,144,188,51,high blood pressure headache dizziness,hypertension
+80,95,106,86,high glucose fatigue frequent urination,diabetes
+69,170,70,118,high glucose fatigue frequent urination,diabetes
+21,158,189,87,high blood pressure headache dizziness,hypertension
+40,94,178,90,chest pain shortness of breath palpitations,cardiac_issue
+32,92,199,111,high glucose fatigue frequent urination,diabetes
+60,142,79,109,chest pain shortness of breath palpitations,cardiac_issue
+46,112,64,63,high glucose fatigue frequent urination,diabetes
+53,142,96,51,high blood pressure headache dizziness,hypertension
+30,126,196,119,high glucose fatigue frequent urination,diabetes
+49,163,112,66,high blood pressure headache dizziness,hypertension
+88,163,158,77,high glucose fatigue frequent urination,diabetes
+76,172,145,115,chest pain shortness of breath palpitations,cardiac_issue
+45,106,167,84,well being no notable symptoms,healthy
+83,174,83,54,well being no notable symptoms,healthy
+59,167,140,114,high blood pressure headache dizziness,hypertension
+62,162,179,89,high blood pressure headache dizziness,hypertension
+79,90,118,105,high blood pressure headache dizziness,hypertension
+74,140,187,85,well being no notable symptoms,healthy
+23,134,173,94,high blood pressure headache dizziness,hypertension
+45,166,174,72,high glucose fatigue frequent urination,diabetes
+45,93,73,96,well being no notable symptoms,healthy
+61,151,68,80,high glucose fatigue frequent urination,diabetes
+47,154,99,60,high blood pressure headache dizziness,hypertension
+79,121,84,59,high glucose fatigue frequent urination,diabetes
+79,123,162,116,chest pain shortness of breath palpitations,cardiac_issue
+18,161,81,63,well being no notable symptoms,healthy
+44,128,63,59,high glucose fatigue frequent urination,diabetes
+79,115,88,50,high blood pressure headache dizziness,hypertension
+20,123,168,54,chest pain shortness of breath palpitations,cardiac_issue
+87,143,157,69,well being no notable symptoms,healthy
+89,92,96,57,high glucose fatigue frequent urination,diabetes
+44,139,134,92,chest pain shortness of breath palpitations,cardiac_issue
+26,101,129,50,high glucose fatigue frequent urination,diabetes
+79,154,187,106,well being no notable symptoms,healthy
+54,143,144,113,well being no notable symptoms,healthy
+68,94,101,77,high blood pressure headache dizziness,hypertension
+61,146,159,86,chest pain shortness of breath palpitations,cardiac_issue
+41,106,100,96,well being no notable symptoms,healthy
+76,136,93,86,well being no notable symptoms,healthy
+49,112,76,98,high blood pressure headache dizziness,hypertension
+69,168,181,93,high blood pressure headache dizziness,hypertension
+79,174,135,105,high glucose fatigue frequent urination,diabetes
+75,103,146,77,well being no notable symptoms,healthy
+69,155,176,55,high glucose fatigue frequent urination,diabetes
+29,164,165,110,well being no notable symptoms,healthy
+56,140,145,69,well being no notable symptoms,healthy
+19,127,86,51,high blood pressure headache dizziness,hypertension
+20,153,116,86,well being no notable symptoms,healthy
+73,127,90,69,high blood pressure headache dizziness,hypertension
+76,139,193,75,chest pain shortness of breath palpitations,cardiac_issue
+19,171,157,78,high glucose fatigue frequent urination,diabetes
+19,119,71,50,high blood pressure headache dizziness,hypertension
+71,168,112,84,high glucose fatigue frequent urination,diabetes
+18,140,197,119,high glucose fatigue frequent urination,diabetes
+36,152,181,108,well being no notable symptoms,healthy
+19,141,105,118,well being no notable symptoms,healthy
+70,127,123,82,well being no notable symptoms,healthy
+61,177,189,100,high blood pressure headache dizziness,hypertension
+49,168,113,61,high blood pressure headache dizziness,hypertension
+87,119,166,69,high blood pressure headache dizziness,hypertension
+49,140,110,102,well being no notable symptoms,healthy
+85,170,95,92,chest pain shortness of breath palpitations,cardiac_issue
+72,94,174,99,high glucose fatigue frequent urination,diabetes
+73,118,85,78,high blood pressure headache dizziness,hypertension
+34,93,88,106,well being no notable symptoms,healthy
+55,99,70,88,well being no notable symptoms,healthy
+41,145,99,105,well being no notable symptoms,healthy
+86,106,70,92,chest pain shortness of breath palpitations,cardiac_issue
+87,163,172,99,high glucose fatigue frequent urination,diabetes
+28,106,98,72,high blood pressure headache dizziness,hypertension
+33,173,113,93,chest pain shortness of breath palpitations,cardiac_issue
+76,177,157,87,well being no notable symptoms,healthy
+87,158,114,72,high glucose fatigue frequent urination,diabetes
+20,123,170,94,well being no notable symptoms,healthy
+37,95,128,101,well being no notable symptoms,healthy
+76,142,115,99,well being no notable symptoms,healthy
+53,155,92,57,well being no notable symptoms,healthy
+36,166,95,50,high glucose fatigue frequent urination,diabetes
+84,132,140,57,well being no notable symptoms,healthy
+36,164,168,78,well being no notable symptoms,healthy
+37,112,132,54,well being no notable symptoms,healthy
+88,144,99,96,well being no notable symptoms,healthy
+69,169,76,83,well being no notable symptoms,healthy
+50,164,188,114,high blood pressure headache dizziness,hypertension
+57,105,120,104,well being no notable symptoms,healthy
+56,97,163,92,well being no notable symptoms,healthy
+18,93,101,79,well being no notable symptoms,healthy
+28,93,84,66,well being no notable symptoms,healthy
+74,145,98,75,well being no notable symptoms,healthy
+67,114,94,57,high glucose fatigue frequent urination,diabetes
+40,156,190,96,well being no notable symptoms,healthy
+48,156,167,95,high blood pressure headache dizziness,hypertension
+59,116,161,117,high glucose fatigue frequent urination,diabetes
+24,121,157,82,well being no notable symptoms,healthy
+33,139,71,50,well being no notable symptoms,healthy
+77,150,78,68,high blood pressure headache dizziness,hypertension
+19,140,160,80,high blood pressure headache dizziness,hypertension
+18,108,103,63,well being no notable symptoms,healthy
+65,110,108,102,high blood pressure headache dizziness,hypertension
+29,94,76,97,high blood pressure headache dizziness,hypertension
+86,171,133,118,high blood pressure headache dizziness,hypertension
+54,131,116,111,high blood pressure headache dizziness,hypertension
+49,150,114,115,high blood pressure headache dizziness,hypertension
+26,111,106,113,high glucose fatigue frequent urination,diabetes
+36,110,71,119,high glucose fatigue frequent urination,diabetes
+65,159,121,112,chest pain shortness of breath palpitations,cardiac_issue
+20,90,139,82,well being no notable symptoms,healthy
+37,94,142,90,well being no notable symptoms,healthy
+41,101,67,97,high blood pressure headache dizziness,hypertension
+71,179,140,62,high blood pressure headache dizziness,hypertension
+50,135,177,80,well being no notable symptoms,healthy
+41,123,84,117,high blood pressure headache dizziness,hypertension
+89,138,148,53,high glucose fatigue frequent urination,diabetes
+53,167,71,68,well being no notable symptoms,healthy
+55,179,118,119,well being no notable symptoms,healthy
+42,134,168,62,high blood pressure headache dizziness,hypertension
+35,116,85,72,high glucose fatigue frequent urination,diabetes
+83,162,106,50,well being no notable symptoms,healthy
+71,115,91,103,high blood pressure headache dizziness,hypertension
+52,136,69,64,well being no notable symptoms,healthy
+78,175,75,114,well being no notable symptoms,healthy
+58,145,85,64,chest pain shortness of breath palpitations,cardiac_issue
+50,152,145,70,high blood pressure headache dizziness,hypertension
+85,137,194,68,well being no notable symptoms,healthy
+50,150,73,109,well being no notable symptoms,healthy
+31,170,138,82,high glucose fatigue frequent urination,diabetes
+38,115,176,98,high blood pressure headache dizziness,hypertension
+65,125,66,84,well being no notable symptoms,healthy
+37,90,196,93,high blood pressure headache dizziness,hypertension
+25,97,174,60,high glucose fatigue frequent urination,diabetes
+24,141,131,115,high blood pressure headache dizziness,hypertension
+84,168,118,95,well being no notable symptoms,healthy
+34,136,141,58,well being no notable symptoms,healthy
+50,145,175,52,well being no notable symptoms,healthy
+65,175,162,75,high glucose fatigue frequent urination,diabetes
+76,103,76,97,high blood pressure headache dizziness,hypertension
+39,179,73,115,well being no notable symptoms,healthy
+47,117,167,119,high glucose fatigue frequent urination,diabetes
+55,176,104,77,high blood pressure headache dizziness,hypertension
+68,167,157,75,well being no notable symptoms,healthy
+71,177,190,74,chest pain shortness of breath palpitations,cardiac_issue
+25,91,96,61,well being no notable symptoms,healthy
+44,115,167,54,well being no notable symptoms,healthy
+44,103,98,97,chest pain shortness of breath palpitations,cardiac_issue
+38,148,74,86,high blood pressure headache dizziness,hypertension
+47,145,179,93,well being no notable symptoms,healthy
+45,96,63,64,chest pain shortness of breath palpitations,cardiac_issue
+81,92,152,92,high blood pressure headache dizziness,hypertension
+86,112,75,97,well being no notable symptoms,healthy
+78,107,167,119,well being no notable symptoms,healthy
+65,127,185,95,well being no notable symptoms,healthy
+36,104,114,92,well being no notable symptoms,healthy
+21,153,93,70,chest pain shortness of breath palpitations,cardiac_issue
+52,178,72,72,well being no notable symptoms,healthy
+81,117,77,96,high blood pressure headache dizziness,hypertension
+66,163,155,64,chest pain shortness of breath palpitations,cardiac_issue
+34,128,182,74,high blood pressure headache dizziness,hypertension
+61,146,98,85,high glucose fatigue frequent urination,diabetes
+47,106,105,100,high glucose fatigue frequent urination,diabetes
+63,175,88,64,high glucose fatigue frequent urination,diabetes
+23,179,121,117,high glucose fatigue frequent urination,diabetes
+54,133,75,70,chest pain shortness of breath palpitations,cardiac_issue
+41,114,180,62,well being no notable symptoms,healthy
+63,106,69,68,well being no notable symptoms,healthy
+70,102,162,83,high blood pressure headache dizziness,hypertension
+77,173,143,117,chest pain shortness of breath palpitations,cardiac_issue
+80,114,192,101,chest pain shortness of breath palpitations,cardiac_issue
+49,157,124,76,well being no notable symptoms,healthy
+50,99,62,78,high blood pressure headache dizziness,hypertension
+84,156,179,77,high blood pressure headache dizziness,hypertension
+35,107,127,84,high blood pressure headache dizziness,hypertension
+42,175,96,57,high blood pressure headache dizziness,hypertension
+71,123,132,65,high glucose fatigue frequent urination,diabetes
+75,97,108,85,chest pain shortness of breath palpitations,cardiac_issue
+84,129,180,79,high glucose fatigue frequent urination,diabetes
+63,172,147,67,high blood pressure headache dizziness,hypertension
+41,131,199,51,high glucose fatigue frequent urination,diabetes
+49,130,96,98,high blood pressure headache dizziness,hypertension
+64,95,120,53,high blood pressure headache dizziness,hypertension
+40,141,183,56,high glucose fatigue frequent urination,diabetes
+83,115,98,88,high glucose fatigue frequent urination,diabetes
+44,153,122,62,well being no notable symptoms,healthy
+19,148,105,80,chest pain shortness of breath palpitations,cardiac_issue
+34,145,147,112,high glucose fatigue frequent urination,diabetes
+50,148,70,105,high glucose fatigue frequent urination,diabetes
+26,159,121,91,well being no notable symptoms,healthy
+60,122,136,110,high glucose fatigue frequent urination,diabetes
+65,142,111,91,high blood pressure headache dizziness,hypertension
+56,111,63,105,chest pain shortness of breath palpitations,cardiac_issue
+59,110,118,85,high blood pressure headache dizziness,hypertension
+43,159,131,117,well being no notable symptoms,healthy
+67,159,152,56,well being no notable symptoms,healthy
+42,93,122,103,high glucose fatigue frequent urination,diabetes
+41,164,113,50,high glucose fatigue frequent urination,diabetes
+30,151,176,93,well being no notable symptoms,healthy
+77,151,169,94,high blood pressure headache dizziness,hypertension
+24,113,133,96,high blood pressure headache dizziness,hypertension
+74,144,166,62,well being no notable symptoms,healthy
+53,98,116,71,well being no notable symptoms,healthy
+62,92,62,70,high blood pressure headache dizziness,hypertension
+37,120,179,58,chest pain shortness of breath palpitations,cardiac_issue
+82,129,65,75,high glucose fatigue frequent urination,diabetes
+25,125,64,58,well being no notable symptoms,healthy
+33,113,64,64,well being no notable symptoms,healthy
+31,95,113,59,well being no notable symptoms,healthy
+32,155,106,91,high glucose fatigue frequent urination,diabetes
+83,173,68,73,chest pain shortness of breath palpitations,cardiac_issue
+49,164,158,98,high blood pressure headache dizziness,hypertension
+80,93,79,75,well being no notable symptoms,healthy
+68,168,181,86,high blood pressure headache dizziness,hypertension
+42,95,120,117,high glucose fatigue frequent urination,diabetes
+75,140,182,99,high glucose fatigue frequent urination,diabetes
+80,151,141,73,chest pain shortness of breath palpitations,cardiac_issue
+79,146,121,68,chest pain shortness of breath palpitations,cardiac_issue
+39,155,62,109,high blood pressure headache dizziness,hypertension
+75,168,72,88,high blood pressure headache dizziness,hypertension
+75,164,179,67,well being no notable symptoms,healthy
+66,97,184,68,high glucose fatigue frequent urination,diabetes
+69,115,148,85,high blood pressure headache dizziness,hypertension
+59,140,132,104,well being no notable symptoms,healthy
+87,134,127,118,well being no notable symptoms,healthy
+32,133,160,96,chest pain shortness of breath palpitations,cardiac_issue
+71,94,157,98,high blood pressure headache dizziness,hypertension
+77,159,70,82,high glucose fatigue frequent urination,diabetes
+25,115,164,70,well being no notable symptoms,healthy
+70,157,126,71,well being no notable symptoms,healthy
+77,108,182,97,well being no notable symptoms,healthy
+22,173,88,86,well being no notable symptoms,healthy
+85,109,196,64,high blood pressure headache dizziness,hypertension
+23,101,135,84,well being no notable symptoms,healthy
+64,136,68,81,high glucose fatigue frequent urination,diabetes
+72,90,99,60,high blood pressure headache dizziness,hypertension
+57,179,84,59,well being no notable symptoms,healthy
+69,103,64,106,high blood pressure headache dizziness,hypertension
+33,153,198,74,high blood pressure headache dizziness,hypertension
+30,127,183,51,chest pain shortness of breath palpitations,cardiac_issue
+47,126,97,113,high glucose fatigue frequent urination,diabetes
+36,100,131,84,well being no notable symptoms,healthy
+34,166,192,56,high glucose fatigue frequent urination,diabetes
+80,92,149,67,well being no notable symptoms,healthy
+36,122,96,116,high blood pressure headache dizziness,hypertension
+75,95,119,91,high glucose fatigue frequent urination,diabetes
+72,139,87,88,chest pain shortness of breath palpitations,cardiac_issue
+79,99,140,90,well being no notable symptoms,healthy
+40,94,173,73,high glucose fatigue frequent urination,diabetes
+26,112,99,109,high glucose fatigue frequent urination,diabetes
+29,99,104,95,chest pain shortness of breath palpitations,cardiac_issue
+18,133,121,68,well being no notable symptoms,healthy
+75,91,152,117,well being no notable symptoms,healthy
+18,102,174,91,well being no notable symptoms,healthy
+51,129,126,81,high blood pressure headache dizziness,hypertension
+65,91,115,88,high blood pressure headache dizziness,hypertension
+18,173,99,85,well being no notable symptoms,healthy
+33,154,157,85,high blood pressure headache dizziness,hypertension
+78,152,99,52,high glucose fatigue frequent urination,diabetes
+81,162,150,57,chest pain shortness of breath palpitations,cardiac_issue
+80,106,92,119,well being no notable symptoms,healthy
+86,98,65,90,well being no notable symptoms,healthy
+39,164,139,117,well being no notable symptoms,healthy
+84,104,151,62,well being no notable symptoms,healthy
+43,113,156,98,high blood pressure headache dizziness,hypertension
+33,127,118,109,high glucose fatigue frequent urination,diabetes
+68,124,118,51,high glucose fatigue frequent urination,diabetes
+74,138,107,109,high glucose fatigue frequent urination,diabetes
+46,158,72,54,well being no notable symptoms,healthy
+86,151,166,93,high glucose fatigue frequent urination,diabetes
+64,149,104,76,high glucose fatigue frequent urination,diabetes
+79,139,148,81,high glucose fatigue frequent urination,diabetes
+86,167,159,70,high blood pressure headache dizziness,hypertension
+33,164,66,57,high glucose fatigue frequent urination,diabetes
+65,98,192,99,high blood pressure headache dizziness,hypertension
+56,123,104,116,high blood pressure headache dizziness,hypertension
+50,165,117,93,high blood pressure headache dizziness,hypertension
+40,124,90,107,high glucose fatigue frequent urination,diabetes
+27,90,82,52,well being no notable symptoms,healthy
+86,129,197,119,high glucose fatigue frequent urination,diabetes
+51,153,166,51,high glucose fatigue frequent urination,diabetes
+69,111,98,93,well being no notable symptoms,healthy
+27,149,141,51,high blood pressure headache dizziness,hypertension
+36,153,159,84,chest pain shortness of breath palpitations,cardiac_issue
+75,161,61,79,well being no notable symptoms,healthy
+18,100,136,57,high glucose fatigue frequent urination,diabetes
+86,103,71,71,well being no notable symptoms,healthy
+21,149,98,93,high blood pressure headache dizziness,hypertension
+33,119,72,107,well being no notable symptoms,healthy
+41,124,105,85,high glucose fatigue frequent urination,diabetes
+19,174,172,118,chest pain shortness of breath palpitations,cardiac_issue
+49,126,76,80,high blood pressure headache dizziness,hypertension
+41,94,163,96,well being no notable symptoms,healthy
+29,172,157,104,well being no notable symptoms,healthy
+67,167,147,111,high blood pressure headache dizziness,hypertension
+52,115,168,79,high glucose fatigue frequent urination,diabetes
+50,151,129,104,well being no notable symptoms,healthy
+50,93,133,65,well being no notable symptoms,healthy
+78,178,122,61,high glucose fatigue frequent urination,diabetes
+68,131,119,66,well being no notable symptoms,healthy
+60,178,138,65,chest pain shortness of breath palpitations,cardiac_issue
+29,107,96,61,chest pain shortness of breath palpitations,cardiac_issue
+84,129,81,57,high blood pressure headache dizziness,hypertension
+82,161,155,52,well being no notable symptoms,healthy
+50,128,127,65,high glucose fatigue frequent urination,diabetes
+57,103,76,79,chest pain shortness of breath palpitations,cardiac_issue
+60,121,71,72,high glucose fatigue frequent urination,diabetes
+61,140,197,54,high blood pressure headache dizziness,hypertension
+46,127,177,114,well being no notable symptoms,healthy
+30,112,81,79,high glucose fatigue frequent urination,diabetes
+29,152,179,70,chest pain shortness of breath palpitations,cardiac_issue
+63,104,109,119,chest pain shortness of breath palpitations,cardiac_issue
+19,114,73,71,well being no notable symptoms,healthy
+52,106,88,81,high blood pressure headache dizziness,hypertension
+25,155,184,82,well being no notable symptoms,healthy
+43,167,66,65,high blood pressure headache dizziness,hypertension
+51,142,88,87,high blood pressure headache dizziness,hypertension
+24,140,198,63,well being no notable symptoms,healthy
+85,128,92,85,high blood pressure headache dizziness,hypertension
+75,140,193,72,high glucose fatigue frequent urination,diabetes
+46,159,170,115,chest pain shortness of breath palpitations,cardiac_issue
+53,95,138,51,high glucose fatigue frequent urination,diabetes
+38,156,117,114,high glucose fatigue frequent urination,diabetes
+53,96,85,116,chest pain shortness of breath palpitations,cardiac_issue
+27,140,88,101,high blood pressure headache dizziness,hypertension
+41,161,63,111,well being no notable symptoms,healthy
+81,131,158,72,chest pain shortness of breath palpitations,cardiac_issue
+66,153,98,75,chest pain shortness of breath palpitations,cardiac_issue
+53,104,74,117,well being no notable symptoms,healthy
+41,118,178,104,high glucose fatigue frequent urination,diabetes
+40,122,88,55,high glucose fatigue frequent urination,diabetes
+79,116,134,84,well being no notable symptoms,healthy
+54,125,175,71,chest pain shortness of breath palpitations,cardiac_issue
+29,118,91,92,well being no notable symptoms,healthy
+72,127,189,64,high blood pressure headache dizziness,hypertension
+30,146,143,109,high blood pressure headache dizziness,hypertension
+40,116,81,61,high blood pressure headache dizziness,hypertension
+47,144,86,98,well being no notable symptoms,healthy
+34,122,140,91,high glucose fatigue frequent urination,diabetes
+79,157,185,87,chest pain shortness of breath palpitations,cardiac_issue
+30,175,151,94,well being no notable symptoms,healthy
+76,155,80,84,high blood pressure headache dizziness,hypertension
+36,99,106,79,well being no notable symptoms,healthy
+66,94,160,79,high glucose fatigue frequent urination,diabetes
+29,163,143,55,well being no notable symptoms,healthy
+78,127,65,116,well being no notable symptoms,healthy
+36,102,190,56,well being no notable symptoms,healthy
+26,120,60,101,well being no notable symptoms,healthy
+88,136,117,63,high glucose fatigue frequent urination,diabetes
+45,177,183,64,high blood pressure headache dizziness,hypertension
+69,141,74,70,well being no notable symptoms,healthy
+33,145,123,84,high blood pressure headache dizziness,hypertension
+86,104,84,115,high glucose fatigue frequent urination,diabetes
+29,118,83,51,high blood pressure headache dizziness,hypertension
+42,97,71,84,well being no notable symptoms,healthy
+69,94,77,69,high blood pressure headache dizziness,hypertension
+70,118,74,59,well being no notable symptoms,healthy
+40,136,86,74,chest pain shortness of breath palpitations,cardiac_issue
+33,157,131,115,high blood pressure headache dizziness,hypertension
+74,165,119,74,high blood pressure headache dizziness,hypertension
+56,134,152,103,high glucose fatigue frequent urination,diabetes
+70,91,112,82,chest pain shortness of breath palpitations,cardiac_issue
+59,116,67,85,high blood pressure headache dizziness,hypertension
+75,125,138,63,high glucose fatigue frequent urination,diabetes
+56,125,86,114,high blood pressure headache dizziness,hypertension
+31,115,109,103,well being no notable symptoms,healthy
+22,132,190,101,high glucose fatigue frequent urination,diabetes
+52,116,152,52,well being no notable symptoms,healthy
+35,158,83,90,chest pain shortness of breath palpitations,cardiac_issue
+26,109,119,55,high blood pressure headache dizziness,hypertension
+75,100,181,74,well being no notable symptoms,healthy
+34,163,190,62,high blood pressure headache dizziness,hypertension
+24,127,105,57,chest pain shortness of breath palpitations,cardiac_issue
+63,95,74,70,well being no notable symptoms,healthy
+30,161,76,117,chest pain shortness of breath palpitations,cardiac_issue
+57,112,185,74,high blood pressure headache dizziness,hypertension
+59,136,143,117,high blood pressure headache dizziness,hypertension
+26,179,68,94,high glucose fatigue frequent urination,diabetes
+67,135,122,109,high glucose fatigue frequent urination,diabetes
+44,101,176,61,high blood pressure headache dizziness,hypertension
+83,179,189,81,high glucose fatigue frequent urination,diabetes
+22,102,147,62,high blood pressure headache dizziness,hypertension
+46,151,131,80,high glucose fatigue frequent urination,diabetes
+54,171,198,69,well being no notable symptoms,healthy
+55,178,123,67,high glucose fatigue frequent urination,diabetes
+25,149,131,109,high blood pressure headache dizziness,hypertension
+82,132,80,112,high glucose fatigue frequent urination,diabetes
+34,165,77,55,high blood pressure headache dizziness,hypertension
+88,157,123,81,chest pain shortness of breath palpitations,cardiac_issue
+62,94,141,92,high blood pressure headache dizziness,hypertension
+21,126,169,51,well being no notable symptoms,healthy
+53,161,154,109,chest pain shortness of breath palpitations,cardiac_issue

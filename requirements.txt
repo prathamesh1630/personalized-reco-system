@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+joblib
+python-jose
+passlib
+streamlit
+sentence-transformers
+scipy
+requests
